@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>point aref</title>
+    <link rel="stylesheet" href="./file css/all.min.css">
+    <link rel="stylesheet" href="./file css/bootstrap.min.css">
+    <link rel="stylesheet" href="./file css/main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="./photos/aref points.jpg" type="image/x-icon">
+
+</head>
+<body>
+    
+    <section class="container my-5">
+        <h1 class="fontHed text-center">points aref</h1>
+        <div class="w-100 py-4 d-flex justify-content-center align-items-center ">
+            <img src="./photos/mix.jpg" width="15%" alt="">
+        </div>
+        
+        <p class="">..............................................................................................................................................................................................................................................................................................................................................................................</p>
+   
+        <div class="w-50 mx-auto">
+            <p class="text-danger text-center fw-bold d-none" id="msgNameFact">من فضلك راجع بياناتك </p>
+            <label for="">
+                <i class="fa-solid fa-language"></i>
+                <span class="fw-bold text-capitalize">اسم الطالب</span>
+            </label>
+            <input type="text"class="form-control my-2" onkeyup=" validRegex()" placeholder=" ادخل اسمك ثلاثي" id="Name">
+            <p class="text-danger d-none" id="msgName">  ادخل الاسم ثلاثيا بالعربي</p>
+            <label for="">
+                <i class="fa-solid fa-arrow-down-1-9"></i>
+                <span class="fw-bold text-capitalize">الكود</span>
+            </label>
+            <input type="number"class="form-control my-2" onkeyup="validCode()" placeholder="ادخل الكود" id="code">
+            <p class="text-danger d-none" id="msgCode">  ادخل الكود الصحيح داخل الكارت  </p>
+
+            <label for="">
+                <i class="fa-solid fa-check"></i>
+                <span class="fw-bold text-capitalize"> واجب الاسبوع الأول</span>
+            </label>
+            <input type="number"class="form-control my-2" onkeyup="validHomeWork()" placeholder=" لو عامل الواجب ادخل 3 " id="homeWork">
+            <p class="text-danger d-none" id="msghomeWork">  ادخل 3 لو عامل واجب الاسبوع الاول لو معملتش ادخل 0   </p>
+
+            <label for="">
+                <i class="fa-solid fa-flask-vial"></i>
+                <span class="fw-bold text-capitalize">درجةإمتحان الأسبوع الأول </span>  
+            </label>
+            <input type="number"class="form-control my-2" onkeyup="validExamOne()" placeholder="ادخل درجة الامتحان" id="examOne">
+            <p class="text-danger d-none" id="msgExamOne">  ادخل درجة  امتحان   الاسبوع الأول   </p>
+
+
+            
+            <label for="">
+                <i class="fa-solid fa-check"></i>
+                <span class="fw-bold text-capitalize"> واجب الأسبوع الثاني</span>
+            </label>
+            <input type="number"class="form-control my-2" onkeyup="validHomeWorktwo()" placeholder=" لو عامل الواجب ادخل 3 " id="homeWorkTwo">
+            <p class="text-danger d-none" id="msghomeWorkTwo">  ادخل 3 لو عامل واجب الاسبوع الثاني لو معملتش ادخل 0   </p>
+            
+
+            <label for="">
+                <i class="fa-solid fa-flask-vial"></i>
+                <span class="fw-bold text-capitalize">درجةإمتحان الأسبوع الثاني </span>
+            </label>
+            <input type="number"class="form-control my-2" onkeyup="validExamTwo()" placeholder="ادخل درجة الامتحان" id="examTwo">
+            <p class="text-danger d-none" id="msgExamTwo">  ادخل درجة  امتحان  الاسبوع الثاني   </p>
+
+
+
+            <label for="">
+                <i class="fa-solid fa-check"></i>
+                <span class="fw-bold text-capitalize"> واجب الأسبوع الثالث</span>
+            </label>
+            <input type="number"class="form-control my-2" onkeyup="validHomeWorkthree()" placeholder=" لو عامل الواجب ادخل 3 " id="homeWorkThree">
+            <p class="text-danger d-none" id="msghomeWorkThree">  ادخل 3 لو عامل واجب الاسبوع الثالث لو معملتش ادخل 0   </p>
+            <label for="">
+                <i class="fa-solid fa-flask-vial"></i>
+                <span class="fw-bold text-capitalize">درجةإمتحان الأسبوع الثالث </span>
+            </label>
+            <input type="number"class="form-control my-2" onkeyup="validExamThree()" placeholder="ادخل درجة الامتحان" id="examThree">
+            <p class="text-danger d-none" id="msgExamThree">  ادخل درجة  امتحان  الاسبوع الثالث   </p>
+
+
+
+
+            <label for="">
+                <i class="fa-solid fa-check"></i>
+                <span class="fw-bold text-capitalize"> واجب الأسبوع الرابع</span>
+            </label>
+            <input type="number"class="form-control my-2" onkeyup="validHomeWorkFour()" placeholder=" لو عامل الواجب ادخل 3 " id="homeWorkFour">
+            <p class="text-danger d-none" id="msghomeWorkFour">  ادخل 3 لو عامل واجب الاسبوع الرابع لو معملتش ادخل 0   </p>
+            <label for="">
+                <i class="fa-solid fa-flask-vial"></i>
+                <span class="fw-bold text-capitalize">درجةإمتحان الأسبوع الرابع </span>
+            </label>
+            <input type="number"class="form-control my-2" onkeyup="validExamFour()" placeholder="ادخل درجة الامتحان" id="examFour">
+            <p class="text-danger d-none" id="msgExamFour">  ادخل درجة امتحان  الاسبوع الرابع   </p>
+           
+            
+            <label for="">
+                <i class="fa-solid fa-check"></i>
+                <span class="fw-bold text-capitalize"> واجب الأسبوع الخامس</span>
+            </label>
+            <input type="number"class="form-control my-2" onkeyup="validHomeWorkFive()" placeholder=" لو عامل الواجب ادخل 3 " id="homeWorkFive">
+            <p class="text-danger d-none" id="msghomeWorkFive">  ادخل 3 لو عامل واجب الاسبوع الخامس لو معملتش ادخل 0   </p>
+            <label for="">
+                <i class="fa-solid fa-flask-vial"></i>
+                <span class="fw-bold text-capitalize">درجةإمتحان الأسبوع الخامس </span>
+            </label>
+            <input type="number"class="form-control my-2" onkeyup="validExamFive()" placeholder="ادخل درجة الامتحان" id="examFive">
+            <p class="text-danger d-none" id="msgExamFive">  ادخل درجة امتحان  الاسبوع الخامس   </p>
+           
+            
+            <label for="">
+                <i class="fa-solid fa-language"></i>
+                <span class="fw-bold text-capitalize">حضور الطالب </span>
+            </label>
+            <input type="text"class="form-control my-2" onkeyup=" validHdoor()" placeholder="  10  لو حضرت الباب كله دخل " id="hdoor">
+            <p class="text-danger d-none" id="msge">   لو حضرت خمس محاضرات دخل: 10 لو حضرت اربع محاضرات دخل: 8 لو حضرت تلت محاضرات دخل: 6 لو حضرت محاضرتين بس متكملش ملهاش لزمة تحسب بوينت </p>
+           
+
+
+            <label for="">
+                <i class="fa-solid fa-vial-circle-check"></i>
+                <span class="fw-bold text-capitalize"> الأمتحان الشامل  </span>
+            </label>
+            <input type="text"class="form-control my-2" onkeyup=" shamell()" placeholder="  درجة امتحانك في شامل الباب الاول " id="shamel">
+            <p class="text-danger d-none" id="msgeShamel"> دخل درجتك صح من فضلك (1-62)  </p>
+           
+
+
+           <div class="d-flex align-items-center justify-content-center my-3">
+            <button class="btn btn-dark fw-bold w-25" onclick="calcpoint()">سجل</button>
+           </div>
+            
+        </div>
+        <div class="bg-white text-center  px-3 ">
+            <span>
+                <h5 class="fw-bold class bg-dark text-white text-center ">point system </h5>
+            </span>
+           <div class="d-block">
+            <span class=" d-block fw-bold">يتم حساب نظام البوينت علي كل باب</span>
+            <span class=" d-block fw-bold"> ده نظام الباب الاول</span>
+            <span class="text-muted fw-bold d-block">حضور الحصه ⭠ نقطتين</span>
+            <span class="text-muted fw-bold d-block">  الواجب ⭠ 3 نقاط</span>
+            <span class="text-muted fw-bold d-block"> الامتحان ⭠ درجة الامتحان</span>
+            <span class="text-muted fw-bold d-block"> الشامل ⭠ درجة الشامل</span>
+           </div>
+            
+        </div>
+        <p class="py-3">..............................................................................................................................................................................................................................................................................................................................................................................</p>
+        <div>
+            <div class="row bg-white  py-2 " >
+                <div class="col-md-6 col-lg-2 fw-bold">
+                    اسم الطالب
+                </div>
+                <div class="col-md-6 col-lg-2 fw-bold">
+                    كود الطالب
+                </div>
+                <div class="col-md-6 col-lg-2 fw-bold">
+                     Total Point
+                </div>
+                <div class="col-md-6 col-lg-2 fw-bold">
+                    Facebook Page
+                </div>
+                <div class="col-md-6 col-lg-2 fw-bold">
+                    Facebook Group
+                </div>
+                <div class="col-md-6 col-lg-2 fw-bold">
+                    Youtube Page
+                </div>
+            </div>
+            <div class="row bg-white py-2" id="rowStudent">
+               
+
+               </div>
+           </div>
+    </section>
+
+    <script src="./file js/bootstrap.bundle.min.js"></script>
+    <script src="./file js/main.js"></script>
+</body>
+</html>
