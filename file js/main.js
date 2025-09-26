@@ -244,7 +244,7 @@ function  validExamFive(){
 
 function  validHomeWork(){
     var rgxhomeWork = document.getElementById("homeWork").value;
-    var regex = /^[30]$/
+    var regex = /^[20]$/
     if(regex.test(rgxhomeWork)){
         homeWork.classList.remove("is-invalid")
         homeWork.classList.add("is-valid")
@@ -266,7 +266,7 @@ function  validHomeWork(){
 
 function  validHomeWorktwo(){
     var rgxhomeWork = document.getElementById("homeWorkTwo").value;
-    var regex = /^[30]$/
+    var regex = /^[20]$/
     if(regex.test(rgxhomeWork)){
        
         homeWorkTwo.classList.add("is-valid")
@@ -288,7 +288,7 @@ function  validHomeWorktwo(){
 
 function  validHomeWorkthree(){
     var rgxhomeWork = document.getElementById("homeWorkThree").value;
-    var regex = /^[30]$/
+    var regex = /^[20]$/
     if(regex.test(rgxhomeWork)){
        
         homeWorkThree.classList.add("is-valid")
@@ -311,7 +311,7 @@ function  validHomeWorkthree(){
 
 function  validHomeWorkFour(){
     var rgxhomeWork = document.getElementById("homeWorkFour").value;
-    var regex = /^[30]$/
+    var regex = /^[20]$/
     if(regex.test(rgxhomeWork)){
        
         homeWorkFour.classList.add("is-valid")
@@ -332,7 +332,7 @@ function  validHomeWorkFour(){
 
 function  validHomeWorkFive(){
     var rgxhomeWork = document.getElementById("homeWorkFive").value;
-    var regex = /^[30]$/
+    var regex = /^[20]$/
     if(regex.test(rgxhomeWork)){
        
         homeWorkFive.classList.add("is-valid")
@@ -353,7 +353,7 @@ function  validHomeWorkFive(){
 
 function  validHdoor(){
     var rgxhomeWork = document.getElementById("hdoor").value;
-    var regex = /^(0|2|4|6|8|10)$/;
+    var regex = /^(0|3|6|9|12|15)$/;
     if(regex.test(rgxhomeWork)){
        
         hdoor.classList.add("is-valid")
@@ -407,12 +407,12 @@ function isFormValid() {
         { element: examThree, regex: /^\d{1,2}$/, msg: msgExamThree, required: false },
         { element: examFour, regex: /^\d{1,2}$/, msg: msgExamFour, required: false },
         { element: examFive, regex: /^\d{1,2}$/, msg: msgExamFive, required: false },
-        { element: homeWork, regex: /^(0|3)$/, msg: msghomeWork, required: false },
-        { element: homeWorkTwo, regex: /^(0|3)$/, msg: msghomeWorkTwo, required: false },
-        { element: homeWorkThree, regex: /^(0|3)$/, msg: msghomeWorkThree, required: false },
-        { element: homeWorkFour, regex: /^(0|3)$/, msg: msghomeWorkFour, required: false },
-        { element: homeWorkFive, regex: /^(0|3)$/, msg: msghomeWorkFive, required: false },
-        { element: hdoor, regex: /^(0|2|4|6|8|10)$/, msg: msge, required: false },
+        { element: homeWork, regex: /^(0|2)$/, msg: msghomeWork, required: false },
+        { element: homeWorkTwo, regex: /^(0|2)$/, msg: msghomeWorkTwo, required: false },
+        { element: homeWorkThree, regex: /^(0|2)$/, msg: msghomeWorkThree, required: false },
+        { element: homeWorkFour, regex: /^(0|2)$/, msg: msghomeWorkFour, required: false },
+        { element: homeWorkFive, regex: /^(0|2)$/, msg: msghomeWorkFive, required: false },
+        { element: hdoor, regex: /^(0|3|6|9|15|15)$/, msg: msge, required: false },
         { element: shamel, regex:  /^(?:[0-9]|[1-5][0-9]|6[0-2])$/, msg: msgeShamel, required: false }
     ];
 
